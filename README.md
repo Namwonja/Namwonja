@@ -1,6 +1,6 @@
 <div align="center">
   <!-- Dynamic Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,15,20&height=250&section=header&text=Amir%20P.%20Adam&fontSize=70&fontAlignY=35&desc=Embedded%20Firmware%20%7C%20Full%20Stack%20Developer&descAlignY=55&descSize=20&animation=fadeIn" width="100%" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,15,20&height=250&section=header&text=Amir%20P.%20Adam&fontSize=70&fontAlignY=35&desc=Electronics%20System%20Engineer%20%7C%20Software%20Developer&descAlignY=55&descSize=20&animation=fadeIn" width="100%" alt="Header" />
 
   <!-- Social Badges -->
   <p align="center">
@@ -35,78 +35,87 @@ I design microcontroller-based solutions, integrate sensors, and build IoT archi
 
 <div align="center">
 
-<table>
+<div align="center">
+
+<table width="1000">
 <tr>
+<td width="50%" valign="top">
 
-<td align="center" width="25%">
-
-### 🎨 Frontend
-
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,ts,js&theme=dark" />
-</a>
-
+**Languages**
 <br>
-
-<sub>
-<b>Next.js</b> · <b>React Native</b> · <b>NativeWind</b> ·
-<b>Tailwind CSS</b> · <b>TypeScript</b> · <b>JavaScript</b> · <b>Expo</b>
-</sub>
+<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white" height="28"/>
+<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" height="28"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" height="28"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" height="28"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" height="28"/>
 
 </td>
+<td width="50%" valign="top">
 
-<td align="center" width="25%">
-
-### ⚙️ Backend
-
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=nestjs,nodejs,py,supabase,firebase&theme=dark" />
-</a>
-
+**Frontend**
 <br>
-
-<sub>
-<b>NestJS</b> · <b>Node.js</b> · <b>Python</b> ·
-<b>Supabase</b> · <b>Firebase</b>
-</sub>
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" height="28"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" height="28"/>
+<img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black" height="28"/>
+<img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" height="28"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" height="28"/>
 
 </td>
-
-<td align="center" width="25%">
-
-### 🔧 Embedded & IoT
-
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=c,cpp,arduino,raspberrypi&theme=dark" />
-</a>
-
-<br>
-
-<sub>
-<b>C</b> · <b>C++</b> · <b>Arduino</b> · <b>Raspberry Pi</b> ·
-<b>IoT</b>
-</sub>
-
-</td>
-
-<td align="center" width="25%">
-
-### 🛠️ Tools
-
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,ubuntu&theme=dark" />
-</a>
-
-<br>
-
-<sub>
-<b>Git</b> · <b>GitHub</b> · <b>VS Code</b> · <b>Ubuntu</b>
-</sub>
-
-</td>
-
 </tr>
+
+<tr><td colspan="2"><br></td></tr>
+
+<tr>
+<td width="50%" valign="top">
+
+**Backend**
+<br>
+<img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" height="28"/>
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" height="28"/>
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" height="28"/>
+
+</td>
+<td width="50%" valign="top">
+
+**Databases**
+<br>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" height="28"/>
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" height="28"/>
+<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" height="28"/>
+
+</td>
+</tr>
+
+<tr><td colspan="2"><br></td></tr>
+
+<tr>
+<td width="50%" valign="top">
+
+**Tools & Platforms**
+<br>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" height="28"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" height="28"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" height="28"/>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" height="28"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" height="28"/>
+
+</td>
+<td width="50%" valign="top">
+
+**Embedded & IoT**
+<br>
+<img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" height="28"/>
+<img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" height="28"/>
+<img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white" height="28"/>
+<img src="https://img.shields.io/badge/LoRa-00587A?style=flat-square" height="28"/>
+<img src="https://img.shields.io/badge/IoT_Core-4B32C3?style=flat-square" height="28"/>
+
+</td>
+</tr>
+
 </table>
+
+</div>
 
 </div>
 <br>

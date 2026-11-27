@@ -85,6 +85,8 @@ I work across software development, UI/UX design, system architecture and data-d
 
 <img src="https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white
 " height="28"/>
+<img src="https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white
+" height="28"/>
 
 </td>
 <td width="50%" valign="top">

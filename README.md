@@ -49,8 +49,6 @@ I work across software development, UI/UX design, system architecture and data-d
 
 <div align="center">
 
-<div align="center">
-
 <table width="1000">
 <tr>
 <td width="50%" valign="top">
@@ -67,10 +65,10 @@ I work across software development, UI/UX design, system architecture and data-d
 
 **Frontend**
 <br>
+
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" height="28"/>
 <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" height="28"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white
-" height="28"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" height="28"/>
 
 </td>
 </tr>
@@ -83,19 +81,16 @@ I work across software development, UI/UX design, system architecture and data-d
 **Backend**
 <br>
 
-<img src="https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white
-" height="28"/>
-<img src="https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white
-" height="28"/>
+<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" height="28"/>
 
 </td>
 <td width="50%" valign="top">
 
 **Databases**
 <br>
+
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" height="28"/>
-<img src="https://img.shields.io/badge/mysql-4479A1?style=flat-square&logo=mysql&logoColor=white
-" height="28"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" height="28"/>
 
 </td>
 </tr>
@@ -110,8 +105,7 @@ I work across software development, UI/UX design, system architecture and data-d
 
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" height="28"/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" height="28"/>
-<img src="https://img.shields.io/badge/figma-E0234E?style=flat-square&logo=nestjs&logoColor=white
-" height="28"/>
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" height="28"/>
 
 </td>
 <td width="50%" valign="top">
@@ -122,12 +116,6 @@ I work across software development, UI/UX design, system architecture and data-d
 </table>
 
 </div>
-
-</div>
-<br>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
-
 ## 📊 GitHub Analytics
 
 <div align="center">

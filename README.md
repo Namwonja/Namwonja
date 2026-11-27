@@ -116,7 +116,7 @@ I work across software development, UI/UX design, system architecture and data-d
 </table>
 
 </div>
-## 📊 GitHub Analytics
+ 📊 GitHub Analytics
 
 <div align="center">
   <!-- Stats & Streak Cards -->
